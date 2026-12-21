@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0a1c17" />
+    <meta
+      name="description"
+      content="OpenISAC brings together open research in integrated sensing and communication across edge systems, quantum technologies, AI, and chips."
+    />
+    <link rel="canonical" href="https://openisac.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="OpenISAC · From signals to systems" />
+    <meta
+      property="og:description"
+      content="Explore four research initiatives, experimental workspaces, workshops, and a mini lecture series in integrated sensing and communication."
+    />
+    <meta property="og:url" content="https://openisac.github.io/" />
+    <title>OpenISAC · From signals to systems</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="frame header-inner">
+        <a class="brand" href="#main-content" aria-label="OpenISAC home"
+          ><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M4 20V12L16 5L28 12V20L16 27L4 20Z" stroke="currentColor" stroke-width="2" />
+            <path d="M10 17V14L16 10L22 14V18L16 22L10 18" stroke="currentColor" stroke-width="2" />
+            <circle cx="16" cy="16" r="2" fill="currentColor" /></svg
+          >OpenISAC</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="#initiatives">Initiatives</a><a href="#lab">OpenISAC Lab</a
+          ><a href="#workshops">Workshops</a><a href="#learn">Learn</a>
+        </nav>
+        <a class="academic-link" href="https://gustybear.github.io/">Yao Zheng · Academic site</a>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="hero frame" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">OPEN RESEARCH IN SENSING & COMMUNICATION</p>
+          <h1 id="hero-title">From signals<br />to <span>systems.</span></h1>
+          <p class="hero-intro">
+            An open home for integrated sensing and communication. Connecting edge systems, quantum
+            ideas, AI, and chips with hands-on experiments.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#initiatives">Explore the initiatives</a
+            ><a class="button secondary" href="#lab">Visit OpenISAC Lab</a>
+          </div>
+          <p class="hero-note">Research <span>·</span> Open source <span>·</span> Education</p>
+        </div>
+        <div class="signal-panel">
+          <div class="panel-label">
+            <span>ONE SIGNAL. MANY POSSIBILITIES.</span><span>ISAC</span>
+          </div>
+          <svg viewBox="0 0 520 430" role="img" aria-labelledby="field-title">
+            <title id="field-title">
+              Conceptual sensing field connecting a radio array to its surroundings
+            </title>
+            <defs>
+              <pattern id="signal-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+                <path d="M26 0H0V26" fill="none" stroke="#335346" stroke-width=".5" />
+              </pattern>
+              <radialGradient id="field-glow">
+                <stop stop-color="#8dea96" stop-opacity=".2" />
+                <stop offset="1" stop-color="#8dea96" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="520" height="430" fill="url(#signal-grid)" />
+            <circle cx="245" cy="225" r="200" fill="url(#field-glow)" />
+            <g fill="none" stroke="#476554" stroke-width="1">
+              <circle cx="245" cy="225" r="52" />
+              <circle cx="245" cy="225" r="103" />
+              <circle cx="245" cy="225" r="154" />
+              <circle cx="245" cy="225" r="205" />
+              <path d="M15 225H505M245 15V415" />
+            </g>
+            <g transform="rotate(-29 245 225)">
+              <path
+                d="M245 225Q350 110 462 225Q350 340 245 225Z"
+                fill="#a8e887"
+                fill-opacity=".13"
+                stroke="#a8e887"
+                stroke-width="1.5"
+              />
+              <path
+                d="M245 225Q345 171 462 225Q345 279 245 225Z"
+                fill="#a8e887"
+                fill-opacity=".15"
+                stroke="#a8e887"
+              />
+              <path d="M245 225H462" stroke="#bfeaa8" stroke-dasharray="4 5" />
+              <circle cx="462" cy="225" r="6" fill="#c4f39e" />
+            </g>
+            <g fill="#c4f39e">
+              <circle cx="245" cy="225" r="10" />
+              <circle cx="115" cy="320" r="4" />
+              <circle cx="335" cy="351" r="4" />
+            </g>
+            <g font-family="sans-serif" font-size="13" fill="#b3c6ba">
+              <text x="261" y="252">TX / RX</text>
+              <text x="334" y="92">SENSE + CONNECT</text>
+              <text x="26" y="404">AN OPEN EXPERIMENTAL HORIZON</text>
+            </g>
+          </svg>
+          <div class="panel-label bottom">
+            <span>Conceptual signal field</span><span>Shared spectrum · shared knowledge</span>
+          </div>
+        </div>
+      </section>
+      <div class="mission">
+        <div class="frame">
+          <p class="eyebrow">ONE PLATFORM. FOUR DIRECTIONS.</p>
+          <p>Build openly. Learn together. Experiment beyond simulation.</p>
+        </div>
+      </div>
+      <section id="initiatives" class="frame section" aria-labelledby="initiatives-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">RESEARCH INITIATIVES</p>
+            <h2 id="initiatives-title">Different frontiers.<br />A common foundation.</h2>
+          </div>
+          <p>
+            Four complementary directions for integrated sensing and communication—from open
+            networks to the hardware behind them.
+          </p>
+        </div>
+        <div class="initiative-grid">
+          <article class="initiative" id="edge">
+            <div class="initiative-top">
+              <span class="category">SYSTEMS</span><span class="badge green">Open source</span>
+            </div>
+            <span class="initiative-icon" aria-hidden="true">⌘</span>
+            <h3>OpenISAC-Edge</h3>
+            <p>
+              An open platform for reproducible ISAC experimentation on a complete open 5G network.
+              Explore the WINGS Lab repository and its OCUDU-based research tools.
+            </p>
+            <div class="tags"><span>Open 5G</span><span>CSI</span></div>
+            <a
+              class="card-link"
+              href="https://github.com/OpenISAC-Edge/OpenISAC-Edge"
+              target="_blank"
+              rel="noopener"
+              >View the GitHub repository</a
+            ><a
+              class="support-link"
+              href="https://luna-xue.github.io/pages/open-source/openisac-edge/"
+              target="_blank"
+              rel="noopener"
+              >WINGS Lab project page</a
+            >
+          </article>
+          <article class="initiative" id="quantum">
+            <div class="initiative-top">
+              <span class="category">QUANTUM</span><span class="badge">Taking shape</span>
+            </div>
+            <span class="initiative-icon quantum-icon" aria-hidden="true">✳</span>
+            <h3>OpenISAC-Quantum</h3>
+            <p>
+              Explore quantum directions in sensing, computing, and networking. QEMI at VTC2027-Fall
+              provides a meeting point for this emerging research community.
+            </p>
+            <div class="tags"><span>Quantum</span><span>Mobile systems</span></div>
+            <a class="card-link" href="https://gustybear.github.io/qemi-2027/"
+              >Explore the QEMI workshop</a
+            ><span class="support-link">Workshop proposal pending approval</span>
+          </article>
+          <article class="initiative" id="ai">
+            <div class="initiative-top">
+              <span class="category">INTELLIGENCE</span><span class="badge">Community</span>
+            </div>
+            <span class="initiative-icon ai-icon" aria-hidden="true">✧</span>
+            <h3>OpenISAC-AI</h3>
+            <p>
+              Bring AI and feedback into sensing and communication. Connect with the ISAC² workshop
+              at INFOCOM to explore systems that interpret, adapt, and act.
+            </p>
+            <div class="tags"><span>AI</span><span>ISAC²</span></div>
+            <a class="card-link" href="https://gustybear.github.io/isac2-2027/"
+              >Explore the ISAC² workshop</a
+            ><span class="support-link">IEEE INFOCOM 2027 · Honolulu</span>
+          </article>
+          <article class="initiative" id="chip">
+            <div class="initiative-top">
+              <span class="category">HARDWARE</span><span class="badge">Taking shape</span>
+            </div>
+            <span class="initiative-icon chip-icon" aria-hidden="true"
+              ><svg
+                width="52"
+                height="52"
+                viewBox="0 0 64 64"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="14" y="14" width="36" height="36" rx="3" />
+                <rect x="23" y="23" width="18" height="18" rx="1" />
+                <path
+                  d="M22 4V14M32 4V14M42 4V14M22 50V60M32 50V60M42 50V60M4 22H14M4 32H14M4 42H14M50 22H60M50 32H60M50 42H60"
+                /></svg
+            ></span>
+            <h3>OpenISAC-Chip</h3>
+            <p>
+              A home for chip-level ISAC research. Project scope, designs, and resources will be
+              added as the initiative develops.
+            </p>
+            <div class="tags"><span>Chips</span><span>ISAC hardware</span></div>
+            <div class="card-link pending">Resources forthcoming</div>
+            <span class="support-link">Initiative in development</span>
+          </article>
+        </div>
+      </section>
+      <section id="lab" class="lab-section" aria-labelledby="lab-title">
+        <div class="frame">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">EXPERIMENTAL WORKSPACES</p>
+              <h2 id="lab-title">OpenISAC Lab</h2>
+            </div>
+            <div>
+              <p>
+                Dedicated workspaces for channel measurements and reconfigurable intelligent
+                surfaces.
+              </p>
+              <p class="availability">Interface placeholders · Hardware not connected</p>
+            </div>
+          </div>
+          <div class="experiment-columns">
+            <article class="equipment-card" aria-labelledby="csi-title">
+              <div class="equipment-heading">
+                <div>
+                  <p class="eyebrow">CHANNEL MEASUREMENTS</p>
+                  <h3 id="csi-title">OpenISAC CSI</h3>
+                </div>
+                <span class="badge">Coming soon</span>
+              </div>
+              <p class="equipment-description">
+                Reserved for the OpenISAC CSI acquisition interface, built on OCUDU, with channel
+                plots and measurement export.
+              </p>
+              <div class="equipment-preview">
+                <div class="preview-toolbar">
+                  <span>Channel state information</span><span>No data</span>
+                </div>
+                <div class="empty-measurement">
+                  <svg viewBox="0 0 280 90" aria-hidden="true">
+                    <path
+                      d="M0 65H280M0 35H280M30 0V90M80 0V90M130 0V90M180 0V90M230 0V90"
+                      stroke="#28473a"
+                      fill="none"
+                    />
+                    <path
+                      d="M10 65L35 62L50 45L65 54L87 25L110 42L130 31L150 50L174 29L195 40L220 19L269 31"
+                      stroke="#87ab90"
+                      stroke-width="2"
+                      stroke-dasharray="4 5"
+                      fill="none"
+                    /></svg
+                  ><strong>Waiting for the OpenISAC CSI interface</strong
+                  ><span>Acquisition · channel visualization · export</span>
+                </div>
+                <div class="placeholder-fields">
+                  <div><span>Connection</span><b>Not configured</b></div>
+                  <div><span>Acquisition</span><b>Idle</b></div>
+                </div>
+                <div class="placeholder-status">OpenISAC CSI interface forthcoming</div>
+              </div>
+              <p class="equipment-footer">Reserved workspace · No live controls</p>
+            </article>
+            <article class="equipment-card" aria-labelledby="ris-title">
+              <div class="equipment-heading">
+                <div>
+                  <p class="eyebrow">RECONFIGURABLE SURFACES</p>
+                  <h3 id="ris-title">OpenISAC RIS</h3>
+                </div>
+                <span class="badge">Coming soon</span>
+              </div>
+              <p class="equipment-description">
+                Reserved for OpenISAC RIS phase profiles, steering sweeps, and timed experiment
+                controls.
+              </p>
+              <div class="equipment-preview">
+                <div class="preview-toolbar"><span>Phase profile</span><span>No profile</span></div>
+                <div class="empty-phase">
+                  <span class="phase-icon" aria-hidden="true">▦</span
+                  ><strong>No profiles loaded</strong><span>Phase grid and profile inspection</span>
+                  <div
+                    class="phase-legend"
+                    aria-label="Illustrative phase scale from zero to two pi radians"
+                  >
+                    <span>0</span><i></i><span>2π rad</span>
+                  </div>
+                </div>
+                <div class="placeholder-fields">
+                  <div><span>Profile setup</span><b>Array & phase resolution</b></div>
+                  <div><span>Run experiment</span><b>Steering sweep & timing</b></div>
+                </div>
+                <div class="placeholder-status">OpenISAC RIS interface forthcoming</div>
+              </div>
+              <p class="equipment-footer">Reserved workspace · No device connected</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="workshops" class="frame section" aria-labelledby="workshops-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MEET & EXCHANGE</p>
+            <h2 id="workshops-title">Ideas move forward<br />when we meet.</h2>
+          </div>
+          <p>
+            Workshop homes for our research community, with calls for papers, programs, and
+            participation information.
+          </p>
+        </div>
+        <div class="workshop-list">
+          <article>
+            <div>
+              <p class="eyebrow">OPENISAC-QUANTUM · IEEE VTC2027-FALL</p>
+              <h3>
+                <a href="https://gustybear.github.io/qemi-2027/"
+                  >Quantum Enhanced Mobile Intelligence</a
+                >
+              </h3>
+              <p>QEMI · Osaka, Japan</p>
+            </div>
+            <div class="workshop-action">
+              <span class="badge">Proposed workshop</span
+              ><a class="text-link" href="https://gustybear.github.io/qemi-2027/"
+                >Visit QEMI 2027</a
+              >
+            </div>
+          </article>
+          <article>
+            <div>
+              <p class="eyebrow">OPENISAC-AI · IEEE INFOCOM 2027</p>
+              <h3>
+                <a href="https://gustybear.github.io/isac2-2027/"
+                  >Integrated Sensing and Communication with Cognition</a
+                >
+              </h3>
+              <p>ISAC² · Honolulu, Hawaiʻi</p>
+            </div>
+            <div class="workshop-action">
+              <span class="badge green">Call for papers</span
+              ><a class="text-link" href="https://gustybear.github.io/isac2-2027/"
+                >Visit ISAC² 2027</a
+              >
+            </div>
+          </article>
+        </div>
+        <div class="archive-heading">
+          <p class="eyebrow">PAST WORKSHOPS</p>
+          <p>Earlier gatherings in sensing and communication.</p>
+        </div>
+        <div class="workshop-list">
+          <article>
+            <div>
+              <p class="eyebrow">IEEE INFOCOM 2026</p>
+              <h3>
+                <a
+                  href="https://infocom2026.ieee-infocom.org/pages/workshop-integrated-sensing-and-communication-futureg-wireless-technologies-isac-futureg-call"
+                  target="_blank"
+                  rel="noopener"
+                  >ISAC-FutureG</a
+                >
+              </h3>
+              <p>
+                Workshop on Integrated Sensing and Communication for FutureG Wireless Technologies.
+              </p>
+            </div>
+            <div class="workshop-action">
+              <span class="badge">Past workshop</span
+              ><a
+                class="text-link"
+                href="https://infocom2026.ieee-infocom.org/pages/workshop-integrated-sensing-and-communication-futureg-wireless-technologies-isac-futureg-call"
+                target="_blank"
+                rel="noopener"
+                >View the workshop call</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="learn" class="learning-section" aria-labelledby="learn-title">
+        <div class="frame learning-grid">
+          <div>
+            <p class="eyebrow">OPEN KNOWLEDGE</p>
+            <h2 id="learn-title">A small series.<br />A practical start.</h2>
+            <p>
+              ISAC 2.0, proposed for a summer 2027 JSPS visit at Osaka University: four two-week
+              modules on Edge &amp; IoT, AI, Quantum, and Chips, using OpenISAC as the shared
+              framework.
+            </p>
+            <span class="badge">Proposed · Summer 2027</span>
+            <div class="actions">
+              <a
+                class="button primary"
+                href="https://gustybear.github.io/teaching/course_jsps_isac2_2027_summer/"
+                >View the eight-week mini-course</a
+              >
+            </div>
+            <p class="secondary-text">
+              JSPS visit acceptance is pending; exact dates and teaching arrangements are to be
+              confirmed. Materials will be added when available.
+            </p>
+          </div>
+          <div class="lessons">
+            <details open>
+              <summary>Weeks 1–2 · ISAC on the Edge</summary>
+              <div>
+                <p>
+                  Start with OpenISAC and ISAC foundations, then explore IoT devices, edge
+                  computing, CSI acquisition, synchronization, and reproducible experiments.
+                </p>
+                <span>Edge computing &amp; IoT</span>
+              </div>
+            </details>
+            <details>
+              <summary>Weeks 3–4 · ISAC with AI</summary>
+              <div>
+                <p>
+                  Build sensing baselines, learn from wireless measurements, and evaluate adaptive
+                  sensing and communication with clear validation procedures.
+                </p>
+                <span>Learning &amp; feedback</span>
+              </div>
+            </details>
+            <details>
+              <summary>Weeks 5–6 · ISAC with Quantum</summary>
+              <div>
+                <p>
+                  Introduce coherence, interference, and measurement, then examine quantum-assisted
+                  concepts alongside classical baselines and practical resource limits.
+                </p>
+                <span>Sensing &amp; measurement concepts</span>
+              </div>
+            </details>
+            <details>
+              <summary>Weeks 7–8 · ISAC Chips</summary>
+              <div>
+                <p>
+                  Connect RF and mixed-signal hardware to system performance and power, and finish
+                  with a small system–chip co-design study.
+                </p>
+                <span>Integrated hardware &amp; co-design</span>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="frame footer-inner">
+        <a class="brand" href="#main-content">OpenISAC</a
+        ><span>Integrated sensing & communication. Open by design.</span
+        ><a href="https://gustybear.github.io/">Academic website</a>
+      </div>
+    </footer>
+  </body>
+</html>
