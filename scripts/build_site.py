@@ -30,7 +30,7 @@ def build():
     stamp = git("log", "-1", "--format=%cI", "--", *PUBLIC_PATHS)
     if not stamp:
         raise ValueError("Commit the public site files before building.")
-    updated = datetime.fromisoformat(stamp)
+    updated = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
     if updated.tzinfo is None:
         raise ValueError("The Git timestamp must include a timezone.")
     utc_stamp = updated.astimezone(timezone.utc).isoformat(timespec="seconds")
